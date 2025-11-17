@@ -1,0 +1,90 @@
+22:24:24.772 Running build in Washington, D.C., USA (East) – iad1
+22:24:24.783 Build machine configuration: 2 cores, 8 GB
+22:24:24.841 Cloning github.com/badidjm9-hue/volo-platform (Branch: master, Commit: 78c6757)
+22:24:24.853 Skipping build cache, deployment was triggered without cache.
+22:24:25.566 Cloning completed: 723.000ms
+22:24:26.596 Running "vercel build"
+22:24:27.016 Vercel CLI 48.10.2
+22:24:27.364 Running "install" command: `npm install`...
+22:24:27.660 npm error config prefix cannot be changed from project config: /vercel/path0/.npmrc.
+22:25:29.094 npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+22:25:29.131 npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+22:25:29.799 npm warn deprecated glob@7.1.7: Glob versions prior to v9 are no longer supported
+22:25:29.869 npm warn deprecated @humanwhocodes/object-schema@2.0.3: Use @eslint/object-schema instead
+22:25:30.144 npm warn deprecated @humanwhocodes/config-array@0.13.0: Use @eslint/config-array instead
+22:25:33.153 npm warn deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+22:25:42.680 
+22:25:42.681 > volo@1.0.0 postinstall
+22:25:42.681 > prisma generate
+22:25:42.681 
+22:25:43.159 Prisma schema loaded from prisma/schema.prisma
+22:25:43.788 
+22:25:43.788 ✔ Generated Prisma Client (v5.22.0) to ./node_modules/@prisma/client in 221ms
+22:25:43.788 
+22:25:43.788 Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+22:25:43.788 
+22:25:43.788 Tip: Easily identify and fix slow SQL queries in your app. Optimize helps you enhance your visibility: https://pris.ly/--optimize
+22:25:43.788 
+22:25:44.001 
+22:25:44.003 added 547 packages, and audited 548 packages in 1m
+22:25:44.004 
+22:25:44.004 162 packages are looking for funding
+22:25:44.005   run `npm fund` for details
+22:25:44.104 
+22:25:44.105 5 vulnerabilities (4 high, 1 critical)
+22:25:44.107 
+22:25:44.108 To address all issues possible, run:
+22:25:44.108   npm audit fix --force
+22:25:44.108 
+22:25:44.108 Some issues need review, and may require choosing
+22:25:44.108 a different dependency.
+22:25:44.108 
+22:25:44.108 Run `npm audit` for details.
+22:25:44.186 Detected Next.js version: 14.0.4
+22:25:44.187 Running "npm run build"
+22:25:44.278 npm error config prefix cannot be changed from project config: /vercel/path0/.npmrc.
+22:25:44.303 
+22:25:44.304 > volo@1.0.0 build
+22:25:44.304 > prisma generate && next build
+22:25:44.304 
+22:25:44.779 Prisma schema loaded from prisma/schema.prisma
+22:25:45.400 
+22:25:45.401 ✔ Generated Prisma Client (v5.22.0) to ./node_modules/@prisma/client in 217ms
+22:25:45.401 
+22:25:45.402 Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+22:25:45.402 
+22:25:45.402 Tip: Curious about the SQL queries Prisma ORM generates? Optimize helps you enhance your visibility: https://pris.ly/tip-2-optimize
+22:25:45.403 
+22:25:45.432 ┌─────────────────────────────────────────────────────────┐
+22:25:45.433 │  Update available 5.22.0 -> 6.19.0                      │
+22:25:45.433 │                                                         │
+22:25:45.433 │  This is a major update - please follow the guide at    │
+22:25:45.433 │  https://pris.ly/d/major-version-upgrade                │
+22:25:45.433 │                                                         │
+22:25:45.434 │  Run the following to update                            │
+22:25:45.434 │    npm i --save-dev prisma@latest                       │
+22:25:45.434 │    npm i @prisma/client@latest                          │
+22:25:45.434 └─────────────────────────────────────────────────────────┘
+22:25:46.106 Attention: Next.js now collects completely anonymous telemetry regarding usage.
+22:25:46.108 This information is used to shape Next.js' roadmap and prioritize features.
+22:25:46.108 You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+22:25:46.108 https://nextjs.org/telemetry
+22:25:46.108 
+22:25:46.194    ▲ Next.js 14.0.4
+22:25:46.195 
+22:25:46.196    Creating an optimized production build ...
+22:25:46.237 
+22:25:46.238 > Build error occurred
+22:25:46.238 Error: ENOENT: no such file or directory, stat '/vercel/path0/tmp'
+22:25:46.239     at async Object.stat (node:internal/fs/promises:1039:18)
+22:25:46.239     at async getFilesInDir (/vercel/path0/node_modules/next/dist/lib/get-files-in-dir.js:24:28)
+22:25:46.239     at async /vercel/path0/node_modules/next/dist/build/index.js:321:32
+22:25:46.239     at async Span.traceAsyncFn (/vercel/path0/node_modules/next/dist/trace/trace.js:147:20)
+22:25:46.240     at async build (/vercel/path0/node_modules/next/dist/build/index.js:187:29)
+22:25:46.240     at async main (/vercel/path0/node_modules/next/dist/bin/next:157:5) {
+22:25:46.240   errno: -2,
+22:25:46.240   code: 'ENOENT',
+22:25:46.240   syscall: 'stat',
+22:25:46.240   path: '/vercel/path0/tmp'
+22:25:46.240 }
+22:25:46.260 Error: Command "npm run build" exited with 1
