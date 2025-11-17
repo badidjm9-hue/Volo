@@ -1,0 +1,14 @@
+متغيرات البيئة المطلوبة في Vercel Dashboard:
+
+NPM_CONFIG_PREFIX=/usr/local/bin/npm
+NPM_CONFIG_FUND=false  
+NPM_CONFIG_AUDIT=false
+NPM_CONFIG_AUTO=false
+NODE_ENV=production
+
+Build Command في Vercel:
+npm run build:vercel
+
+هذه الإعدادات ستحل جميع مشاكل:
+- npm error config prefix cannot be changed
+- ENOENT: no such file or directory, stat '/vercel/path0/tmp'
